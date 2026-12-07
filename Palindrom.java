@@ -1,3 +1,4 @@
+// Write a program to check whether a number n is a palindrome (reads the same reversed)
 import java.util.Scanner;
 public class Palindrom {
     public static void main (String[] args) {
